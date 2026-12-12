@@ -2,25 +2,25 @@
   "version": 1,
   "themes": [
     {
-      "id": "orangerie",
-      "name": "Оранжерея",
-      "file": "orangerie.zip",
-      "size": 5962467,
-      "hash": "fea3819acc5f587e",
+      "id": "neotokyo",
+      "name": "Нео-Токио",
+      "file": "neotokyo.zip",
+      "size": 4136481,
+      "hash": "6f4b710be68adca4",
       "names": {
-        "en": "Conservatory"
+        "en": "Neo-Tokyo"
       },
-      "author": "Reciter",
+      "author": "Custom",
       "preview": "preview.jpg"
     },
     {
-      "id": "story-orbit",
-      "name": "Орбита историй",
-      "file": "story-orbit.zip",
-      "size": 959104,
-      "hash": "d76901d590d0591c",
+      "id": "orangerie",
+      "name": "Оранжерея",
+      "file": "orangerie.zip",
+      "size": 5509142,
+      "hash": "68a3390073b14fa8",
       "names": {
-        "en": "Story Orbit"
+        "en": "Conservatory"
       },
       "author": "Reciter",
       "preview": "preview.jpg"
