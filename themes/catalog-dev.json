@@ -3,14 +3,14 @@
   "themes": [
     {
       "id": "neotokyo",
-      "name": "Нео-Токио",
+      "name": "Неоновый горизонт",
       "file": "neotokyo.zip",
-      "size": 4028749,
-      "hash": "bb0ffcec3b350554",
+      "size": 3943142,
+      "hash": "4da549b9e59f5638",
       "names": {
-        "en": "Neo-Tokyo"
+        "en": "Neon Horizon"
       },
-      "author": "Custom",
+      "author": "Reciter",
       "preview": "preview.jpg"
     },
     {
