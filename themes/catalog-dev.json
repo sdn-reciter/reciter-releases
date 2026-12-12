@@ -1,29 +1,4 @@
 {
   "version": 1,
-  "themes": [
-    {
-      "id": "neotokyo",
-      "name": "Неоновый горизонт",
-      "file": "neotokyo.zip",
-      "size": 3943142,
-      "hash": "4da549b9e59f5638",
-      "names": {
-        "en": "Neon Horizon"
-      },
-      "author": "Reciter",
-      "preview": "preview.jpg"
-    },
-    {
-      "id": "orangerie",
-      "name": "Оранжерея",
-      "file": "orangerie.zip",
-      "size": 5569597,
-      "hash": "1efce13068478e19",
-      "names": {
-        "en": "Conservatory"
-      },
-      "author": "Reciter",
-      "preview": "preview.jpg"
-    }
-  ]
+  "themes": []
 }
